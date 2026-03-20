@@ -1,26 +1,160 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-background: #F5F7FA;
+  --color-foreground: #1a1a1a;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+/* Lesson content - Intercom HTML styling */
+.lesson-content {
+  line-height: 1.75;
+}
+
+.lesson-content h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0D3B44;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.lesson-content h2 {
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #0D3B44;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lesson-content h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #0D3B44;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.lesson-content p {
+  margin-bottom: 1rem;
+  color: #374151;
+}
+
+.lesson-content ul,
+.lesson-content ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.lesson-content ul {
+  list-style-type: disc;
+}
+
+.lesson-content ol {
+  list-style-type: decimal;
+}
+
+.lesson-content li {
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+.lesson-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  margin: 1.5rem 0;
+  border: 1px solid #e5e7eb;
+}
+
+.lesson-content a {
+  color: #0D3B44;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.lesson-content a:hover {
+  color: #1A5C6B;
+}
+
+.lesson-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.875rem;
+}
+
+.lesson-content th,
+.lesson-content td {
+  padding: 0.75rem 1rem;
+  border: 1px solid #e5e7eb;
+  text-align: left;
+  vertical-align: top;
+}
+
+.lesson-content th {
+  background: #F5F7FA;
+  font-weight: 600;
+  color: #0D3B44;
+}
+
+.lesson-content td:first-child {
+  font-weight: 600;
+  color: #0D3B44;
+  white-space: nowrap;
+}
+
+.lesson-content blockquote {
+  border-left: 4px solid #0D3B44;
+  padding: 1rem 1.25rem;
+  background: #F5F7FA;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 1.5rem 0;
+  color: #374151;
+}
+
+/* Intercom-specific elements */
+.lesson-content .intercom-container {
+  margin: 1rem 0;
+}
+
+.lesson-content .intercom-interblocks-callout {
+  border-left: 4px solid #0D3B44;
+  padding: 1rem 1.25rem;
+  background: #F0F9FF;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 1.5rem 0;
+}
+
+.lesson-content .intercom-interblocks-code {
+  background: #1a1a1a;
+  color: #e5e7eb;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  font-size: 0.875rem;
+}
+
+.lesson-content video,
+.lesson-content iframe {
+  max-width: 100%;
+  border-radius: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+/* Section cards within lessons */
+.lesson-content > div {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1.5rem;
 }
