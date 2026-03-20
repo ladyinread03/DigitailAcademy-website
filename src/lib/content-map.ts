@@ -1,6 +1,7 @@
 import { Phase } from "./types";
 
 export const ROLES = [
+  { value: "general-user", label: "General User" },
   { value: "veterinarian", label: "Veterinarian (DVM)" },
   { value: "vet-technician", label: "Vet Technician" },
   { value: "receptionist", label: "Receptionist / Front Desk" },
@@ -24,6 +25,7 @@ export const PHASES: Phase[] = [
             articleId: "5045791",
             title: "Change your Password",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -35,6 +37,7 @@ export const PHASES: Phase[] = [
             articleId: "5993101",
             title: "Two-factor authentication with TypingDNA",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -46,6 +49,7 @@ export const PHASES: Phase[] = [
             articleId: "5043043",
             title: "Customize your Profile",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -57,6 +61,7 @@ export const PHASES: Phase[] = [
             articleId: "5043046",
             title: "Set your Schedule",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -68,6 +73,7 @@ export const PHASES: Phase[] = [
             articleId: "4968038",
             title: "Add your Signature or Stamp",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -85,6 +91,7 @@ export const PHASES: Phase[] = [
             articleId: "11501972",
             title: "Overview of the My Dashboard Page",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -96,6 +103,7 @@ export const PHASES: Phase[] = [
             articleId: "6228300",
             title: "Overview of the Notification Center",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -107,6 +115,7 @@ export const PHASES: Phase[] = [
             articleId: "12478217",
             title: "Setting Personal Notification Preferences",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -118,6 +127,7 @@ export const PHASES: Phase[] = [
             articleId: "13575497",
             title: "Quick Search: Navigate Digitail in Seconds [Beta]",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -129,6 +139,7 @@ export const PHASES: Phase[] = [
             articleId: "13844688",
             title: "Time Clock (Beta)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -146,6 +157,7 @@ export const PHASES: Phase[] = [
             articleId: "5142146",
             title: "How to Contact Support",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -157,6 +169,7 @@ export const PHASES: Phase[] = [
             articleId: "12305577",
             title: "Placement rationale of the support chat icon",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -181,6 +194,7 @@ export const PHASES: Phase[] = [
             articleId: "5796951",
             title: "New Calendar Update",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -192,6 +206,7 @@ export const PHASES: Phase[] = [
             articleId: "4991707",
             title: "Overview of the Calendar",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -203,6 +218,7 @@ export const PHASES: Phase[] = [
             articleId: "4991674",
             title: "Add an appointment",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -214,6 +230,7 @@ export const PHASES: Phase[] = [
             articleId: "4991679",
             title: "Add a quick appointment",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -225,6 +242,7 @@ export const PHASES: Phase[] = [
             articleId: "4991677",
             title: "Reschedule an appointment",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -236,6 +254,7 @@ export const PHASES: Phase[] = [
             articleId: "4991678",
             title: "Cancel an appointment",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -247,6 +266,7 @@ export const PHASES: Phase[] = [
             articleId: "6235317",
             title: "Mark an appointment as no-show",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -258,6 +278,7 @@ export const PHASES: Phase[] = [
             articleId: "12621926",
             title: "Calendar search: Next available slot (NAS)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -269,6 +290,7 @@ export const PHASES: Phase[] = [
             articleId: "4968027",
             title: "Appointments sync with Google Calendar",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -280,6 +302,7 @@ export const PHASES: Phase[] = [
             articleId: "13376724",
             title: "Recommended Visits: How to Add, Assign, and Schedule",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -297,6 +320,7 @@ export const PHASES: Phase[] = [
             articleId: "13002393",
             title: "Add a new client and/or patient from the calendar",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -308,6 +332,7 @@ export const PHASES: Phase[] = [
             articleId: "4991641",
             title: "Add a new Client / Patient",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -319,6 +344,7 @@ export const PHASES: Phase[] = [
             articleId: "6228135",
             title: "Quick Search for Patients, Clients, or Contact Persons",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -336,6 +362,7 @@ export const PHASES: Phase[] = [
             articleId: "12305660",
             title: "Customize appointment visibility & display order (Online Booking)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -347,6 +374,7 @@ export const PHASES: Phase[] = [
             articleId: "4991728",
             title: "Review Appointment Requests",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -358,6 +386,7 @@ export const PHASES: Phase[] = [
             articleId: "10126102",
             title: "Booking Online Appointments for multiple pets",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -369,6 +398,7 @@ export const PHASES: Phase[] = [
             articleId: "10515705",
             title: "Collecting Deposits for Appointments",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -380,6 +410,7 @@ export const PHASES: Phase[] = [
             articleId: "10137720",
             title: "How to fill in Forms and Select Services When Booking an Appointment Online",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -397,6 +428,7 @@ export const PHASES: Phase[] = [
             articleId: "5188197",
             title: "Add and manage tasks",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -414,6 +446,7 @@ export const PHASES: Phase[] = [
             articleId: "5007814",
             title: "Import Clients & Patients",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -425,6 +458,7 @@ export const PHASES: Phase[] = [
             articleId: "6268633",
             title: "Add Historical / External Medications",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -449,6 +483,7 @@ export const PHASES: Phase[] = [
             articleId: "4991649",
             title: "Add new Patients to the same Client",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -460,6 +495,7 @@ export const PHASES: Phase[] = [
             articleId: "4991646",
             title: "Edit Client Information",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -471,6 +507,7 @@ export const PHASES: Phase[] = [
             articleId: "4991668",
             title: "Edit Patient Information",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -482,6 +519,7 @@ export const PHASES: Phase[] = [
             articleId: "4991660",
             title: "Client Profile Overview",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -493,6 +531,7 @@ export const PHASES: Phase[] = [
             articleId: "4991658",
             title: "Patient Health Card Overview",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -504,6 +543,7 @@ export const PHASES: Phase[] = [
             articleId: "5998626",
             title: "Patient Timeline Overview",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "good-to-know",
@@ -515,6 +555,7 @@ export const PHASES: Phase[] = [
             articleId: "9392377",
             title: "Primary and Secondary Owners (co-owners)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -526,6 +567,7 @@ export const PHASES: Phase[] = [
             articleId: "6449806",
             title: "Preview / Download Patient's Preventive History",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -537,6 +579,7 @@ export const PHASES: Phase[] = [
             articleId: "9398630",
             title: "Email is taken, but I can't find the client",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -548,6 +591,7 @@ export const PHASES: Phase[] = [
             articleId: "9004855",
             title: "PetLink Microchip Integration",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -565,6 +609,7 @@ export const PHASES: Phase[] = [
             articleId: "4991645",
             title: "Archive Patients",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -576,6 +621,7 @@ export const PHASES: Phase[] = [
             articleId: "4991648",
             title: "Change Patient's Owner",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -587,6 +633,7 @@ export const PHASES: Phase[] = [
             articleId: "9362282",
             title: "Merge Clients or Patients",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -598,6 +645,7 @@ export const PHASES: Phase[] = [
             articleId: "5387337",
             title: "Changelog for Client Information",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -609,6 +657,7 @@ export const PHASES: Phase[] = [
             articleId: "5387319",
             title: "Track Changes of Patient Information",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": null,
               "receptionist": "must-know",
@@ -626,6 +675,7 @@ export const PHASES: Phase[] = [
             articleId: "5327158",
             title: "Request Signatures Electronically",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -637,6 +687,7 @@ export const PHASES: Phase[] = [
             articleId: "8409582",
             title: "Tails AI Patient Intake",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -654,6 +705,7 @@ export const PHASES: Phase[] = [
             articleId: "5815348",
             title: "The Flowboard",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -665,6 +717,7 @@ export const PHASES: Phase[] = [
             articleId: "8500136",
             title: "The Whiteboard",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -676,6 +729,7 @@ export const PHASES: Phase[] = [
             articleId: "8246756",
             title: "Bulk actions to Download/Email Documents from Flowboard",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -700,6 +754,7 @@ export const PHASES: Phase[] = [
             articleId: "10029284",
             title: "Adding Products/Services to a Record/Counter Sale",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -711,6 +766,7 @@ export const PHASES: Phase[] = [
             articleId: "4992617",
             title: "Billing section",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "good-to-know",
@@ -722,6 +778,7 @@ export const PHASES: Phase[] = [
             articleId: "5021820",
             title: "Record overview",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -733,6 +790,7 @@ export const PHASES: Phase[] = [
             articleId: "5042635",
             title: "Record Statuses: Draft, Open, Closed",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "good-to-know",
@@ -744,6 +802,7 @@ export const PHASES: Phase[] = [
             articleId: "5042689",
             title: "Autosave records",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -755,6 +814,7 @@ export const PHASES: Phase[] = [
             articleId: "5028175",
             title: "Record summary",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "good-to-know",
@@ -766,6 +826,7 @@ export const PHASES: Phase[] = [
             articleId: "5025954",
             title: "Overview of the Subjective section",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -777,6 +838,7 @@ export const PHASES: Phase[] = [
             articleId: "5025986",
             title: "Overview the Objective section",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -788,6 +850,7 @@ export const PHASES: Phase[] = [
             articleId: "5026193",
             title: "Overview of the Assessment section",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -799,6 +862,7 @@ export const PHASES: Phase[] = [
             articleId: "5026209",
             title: "Overview of the Plan section",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -810,6 +874,7 @@ export const PHASES: Phase[] = [
             articleId: "4992617",
             title: "Billing section",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "good-to-know",
@@ -821,6 +886,7 @@ export const PHASES: Phase[] = [
             articleId: "5669495",
             title: "Add comments / notes & user mentions",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "good-to-know",
@@ -832,6 +898,7 @@ export const PHASES: Phase[] = [
             articleId: "5028132",
             title: "Share records with others",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -843,6 +910,7 @@ export const PHASES: Phase[] = [
             articleId: "4992718",
             title: "Share the record summary",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -854,6 +922,7 @@ export const PHASES: Phase[] = [
             articleId: "12045378",
             title: "How to write in a product or service",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -871,6 +940,7 @@ export const PHASES: Phase[] = [
             articleId: "11184090",
             title: "Generate Discharge Notes",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "good-to-know",
@@ -882,6 +952,7 @@ export const PHASES: Phase[] = [
             articleId: "5063101",
             title: "Generate Prescriptions and Refills",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -893,6 +964,7 @@ export const PHASES: Phase[] = [
             articleId: "12305748",
             title: "How can I access and manage historical medication records?",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -904,6 +976,7 @@ export const PHASES: Phase[] = [
             articleId: "12305796",
             title: "Manage and update pet vaccination records",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -915,6 +988,7 @@ export const PHASES: Phase[] = [
             articleId: "8105721",
             title: "Create and Share Certificates",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -926,6 +1000,7 @@ export const PHASES: Phase[] = [
             articleId: "9820459",
             title: "Manage prescriptions through Vetsource",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -937,6 +1012,7 @@ export const PHASES: Phase[] = [
             articleId: "10323086",
             title: "Manage prescriptions through Vetcove",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -948,6 +1024,7 @@ export const PHASES: Phase[] = [
             articleId: "9912472",
             title: "How to add a Rabies Tag to the patient's visit or profile?",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "good-to-know",
@@ -965,6 +1042,7 @@ export const PHASES: Phase[] = [
             articleId: "9250964",
             title: "Manage and Create Body Maps",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -976,6 +1054,7 @@ export const PHASES: Phase[] = [
             articleId: "8428361",
             title: "Create a Dental Chart",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -987,6 +1066,7 @@ export const PHASES: Phase[] = [
             articleId: "11021899",
             title: "Create an Anesthesia Chart",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -998,6 +1078,7 @@ export const PHASES: Phase[] = [
             articleId: "11972206",
             title: "Sync monitoring charts from Digicare to Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1015,6 +1096,7 @@ export const PHASES: Phase[] = [
             articleId: "5327262",
             title: "Create, Sync and E-Sign a Treatment Plan",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1026,6 +1108,7 @@ export const PHASES: Phase[] = [
             articleId: "12305622",
             title: "What is the difference between treatment plans and treatments, and how to create one?",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "good-to-know",
@@ -1043,6 +1126,7 @@ export const PHASES: Phase[] = [
             articleId: "9006025",
             title: "Order Microvet Lab tests",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1054,6 +1138,7 @@ export const PHASES: Phase[] = [
             articleId: "6162137",
             title: "Order Zoetis Lab tests",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1065,6 +1150,7 @@ export const PHASES: Phase[] = [
             articleId: "8556454",
             title: "Order Heska Lab tests",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1076,6 +1162,7 @@ export const PHASES: Phase[] = [
             articleId: "7438052",
             title: "Order Sound SmartPACS",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1087,6 +1174,7 @@ export const PHASES: Phase[] = [
             articleId: "7036467",
             title: "Order Ellie Diagnostics tests",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1098,6 +1186,7 @@ export const PHASES: Phase[] = [
             articleId: "6916971",
             title: "Order IDEXX Web PACS",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1109,6 +1198,7 @@ export const PHASES: Phase[] = [
             articleId: "6162117",
             title: "Order Antech Lab tests",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1120,6 +1210,7 @@ export const PHASES: Phase[] = [
             articleId: "6161999",
             title: "Order IDEXX Lab tests",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1131,6 +1222,7 @@ export const PHASES: Phase[] = [
             articleId: "13703750",
             title: "VetSnap Integration",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -1148,6 +1240,7 @@ export const PHASES: Phase[] = [
             articleId: "8684084",
             title: "Tails AI Dictation",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1159,6 +1252,7 @@ export const PHASES: Phase[] = [
             articleId: "8656757",
             title: "Tails AI Dictation for Quick SOAPs",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1170,6 +1264,7 @@ export const PHASES: Phase[] = [
             articleId: "11628025",
             title: "Customize Tails AI Dictation for Quick SOAPs",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -1181,6 +1276,7 @@ export const PHASES: Phase[] = [
             articleId: "10718415",
             title: "How to Customize Training Data in Tails Quick SOAP Classic",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": null,
               "receptionist": null,
@@ -1192,6 +1288,7 @@ export const PHASES: Phase[] = [
             articleId: "10655624",
             title: "Sync Your Tails VIP SOAP Notes to Digitail PIMS",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1203,6 +1300,7 @@ export const PHASES: Phase[] = [
             articleId: "10027948",
             title: "Tails AI Assistant – SOAP Verification",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -1227,6 +1325,7 @@ export const PHASES: Phase[] = [
             articleId: "5817384",
             title: "Sale / Invoice Statuses",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1238,6 +1337,7 @@ export const PHASES: Phase[] = [
             articleId: "5030853",
             title: "Generate and Share Invoices",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1249,6 +1349,7 @@ export const PHASES: Phase[] = [
             articleId: "5631964",
             title: "Generate a Consolidated Invoice",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1260,6 +1361,7 @@ export const PHASES: Phase[] = [
             articleId: "6455157",
             title: "Price Checker",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1271,6 +1373,7 @@ export const PHASES: Phase[] = [
             articleId: "13844358",
             title: "Preselling Products not in stock (Coming Soon)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -1288,6 +1391,7 @@ export const PHASES: Phase[] = [
             articleId: "5042095",
             title: "Record Payments",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1299,6 +1403,7 @@ export const PHASES: Phase[] = [
             articleId: "8587363",
             title: "Scan QR to Pay Invoices",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1310,6 +1415,7 @@ export const PHASES: Phase[] = [
             articleId: "12016993",
             title: "Prevent Duplicate Transactions (Payments/Refunds)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1321,6 +1427,7 @@ export const PHASES: Phase[] = [
             articleId: "10130871",
             title: "Charge using CareCredit",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1332,6 +1439,7 @@ export const PHASES: Phase[] = [
             articleId: "9215231",
             title: "Preview/Share Payment & Refund Receipts",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1343,6 +1451,7 @@ export const PHASES: Phase[] = [
             articleId: "4954756",
             title: "Charge using VetPay",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1354,6 +1463,7 @@ export const PHASES: Phase[] = [
             articleId: "9026589",
             title: "Charge using Digitail Secure Payments (DSP)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1365,6 +1475,7 @@ export const PHASES: Phase[] = [
             articleId: "9969153",
             title: "Tails AI Assistant – Voice to Invoice",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -1382,6 +1493,7 @@ export const PHASES: Phase[] = [
             articleId: "12764480",
             title: "Understanding Open Invoice Accounting",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -1393,6 +1505,7 @@ export const PHASES: Phase[] = [
             articleId: "10454986",
             title: "How to Write Off Bad Debt",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -1404,6 +1517,7 @@ export const PHASES: Phase[] = [
             articleId: "6464837",
             title: "How to Generate a Client Statement",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1415,6 +1529,7 @@ export const PHASES: Phase[] = [
             articleId: "6460239",
             title: "Keep track of Client Balances",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1426,6 +1541,7 @@ export const PHASES: Phase[] = [
             articleId: "5042251",
             title: "Payments Reports – End of Day",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1437,6 +1553,7 @@ export const PHASES: Phase[] = [
             articleId: "9293395",
             title: "DSP - End-of-day reporting",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1448,6 +1565,7 @@ export const PHASES: Phase[] = [
             articleId: "13550917",
             title: "End of Day (EOD) Management & Reconciliation (Beta)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1465,6 +1583,7 @@ export const PHASES: Phase[] = [
             articleId: "10471083",
             title: "How are Discounts Applied to a Sale?",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1476,6 +1595,7 @@ export const PHASES: Phase[] = [
             articleId: "5029464",
             title: "Apply Discounts to a Record/Counter Sale",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1487,6 +1607,7 @@ export const PHASES: Phase[] = [
             articleId: "9612986",
             title: "Issuing and Voiding Credit Notes",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1498,6 +1619,7 @@ export const PHASES: Phase[] = [
             articleId: "9863649",
             title: "Why does the client have a credit balance?",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1515,6 +1637,7 @@ export const PHASES: Phase[] = [
             articleId: "5745101",
             title: "Refund a Payment",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1526,6 +1649,7 @@ export const PHASES: Phase[] = [
             articleId: "6627453",
             title: "Returning Products & Refunding Product Payments",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1537,6 +1661,7 @@ export const PHASES: Phase[] = [
             articleId: "10304420",
             title: "Crediting Services",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1548,6 +1673,7 @@ export const PHASES: Phase[] = [
             articleId: "12305772",
             title: "Perform a reversal refund and use client credit to close a balance",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1559,6 +1685,7 @@ export const PHASES: Phase[] = [
             articleId: "12305782",
             title: "Payment reversals and refunds managed between Digitail and Stripe",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -1570,6 +1697,7 @@ export const PHASES: Phase[] = [
             articleId: "12305566",
             title: "How do I handle refund limitations when processing credit notes with payment terminals",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1594,6 +1722,7 @@ export const PHASES: Phase[] = [
             articleId: "12016991",
             title: "Manage appointment cancellations/rescheduling in the app",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1605,6 +1734,7 @@ export const PHASES: Phase[] = [
             articleId: "5050540",
             title: "Discover the Pet Parent App",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1616,6 +1746,7 @@ export const PHASES: Phase[] = [
             articleId: "5050613",
             title: "How the Portal is integrated with the PIMS",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1627,6 +1758,7 @@ export const PHASES: Phase[] = [
             articleId: "5050650",
             title: "Invite Clients to the App",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1638,6 +1770,7 @@ export const PHASES: Phase[] = [
             articleId: "5050594",
             title: "Download & Access the Pet Parent App",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1649,6 +1782,7 @@ export const PHASES: Phase[] = [
             articleId: "5007822",
             title: "The Patient Profile in the App",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -1660,6 +1794,7 @@ export const PHASES: Phase[] = [
             articleId: "9938103",
             title: "Document sharing in the app",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -1671,6 +1806,7 @@ export const PHASES: Phase[] = [
             articleId: "9937823",
             title: "Chat with the clinic",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1682,6 +1818,7 @@ export const PHASES: Phase[] = [
             articleId: "5051724",
             title: "Requesting an Appointment through the Pet Portal",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1693,6 +1830,7 @@ export const PHASES: Phase[] = [
             articleId: "5051748",
             title: "Manage an Appointment through the App",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1704,6 +1842,7 @@ export const PHASES: Phase[] = [
             articleId: "12016991",
             title: "Manage appointment cancellations/rescheduling in the app",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1715,6 +1854,7 @@ export const PHASES: Phase[] = [
             articleId: "9797807",
             title: "How to remove a pet from Digitail mobile app?",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1726,6 +1866,7 @@ export const PHASES: Phase[] = [
             articleId: "10118505",
             title: "Reset Your Digitail Pet Parent App Password",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1737,6 +1878,7 @@ export const PHASES: Phase[] = [
             articleId: "12305756",
             title: "How update pet information in the Digitail app",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1748,6 +1890,7 @@ export const PHASES: Phase[] = [
             articleId: "12601847",
             title: "How to Use the Digitail Pet Parent App to Manage Your Pet's Care",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1765,6 +1908,7 @@ export const PHASES: Phase[] = [
             articleId: "6359650",
             title: "Chat with Clients",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1776,6 +1920,7 @@ export const PHASES: Phase[] = [
             articleId: "6635947",
             title: "Search Chat conversations & messages",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1787,6 +1932,7 @@ export const PHASES: Phase[] = [
             articleId: "4992879",
             title: "Send a Direct Message to a Client",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1798,6 +1944,7 @@ export const PHASES: Phase[] = [
             articleId: "6836023",
             title: "Schedule Chat messages",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1809,6 +1956,7 @@ export const PHASES: Phase[] = [
             articleId: "6590185",
             title: "Assign users to Chat conversations",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1820,6 +1968,7 @@ export const PHASES: Phase[] = [
             articleId: "6538283",
             title: "Add Client Comms - Phone Logs or Other Interactions",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -1831,6 +1980,7 @@ export const PHASES: Phase[] = [
             articleId: "6765456",
             title: "Centralize all Client Notifications & Communication",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1842,6 +1992,7 @@ export const PHASES: Phase[] = [
             articleId: "8406749",
             title: "2-Way SMS",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1853,6 +2004,7 @@ export const PHASES: Phase[] = [
             articleId: "4955054",
             title: "All Communication Tools in one place",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1864,6 +2016,7 @@ export const PHASES: Phase[] = [
             articleId: "9453562",
             title: "Tails AI Dictation – Summarize Your Phone Logs",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1881,6 +2034,7 @@ export const PHASES: Phase[] = [
             articleId: "6360013",
             title: "Telemedicine & Telehealth Services",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -1892,6 +2046,7 @@ export const PHASES: Phase[] = [
             articleId: "5901122",
             title: "Telemedicine Appointments",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": null,
               "receptionist": "must-know",
@@ -1909,6 +2064,7 @@ export const PHASES: Phase[] = [
             articleId: "13179499",
             title: "Make VoIP calls from within Digitail [Closed Beta]",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -1920,6 +2076,7 @@ export const PHASES: Phase[] = [
             articleId: "9755681",
             title: "VoIP integration with Fetchit",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1931,6 +2088,7 @@ export const PHASES: Phase[] = [
             articleId: "6929218",
             title: "VoIP integration with Kontak",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1942,6 +2100,7 @@ export const PHASES: Phase[] = [
             articleId: "12305606",
             title: "Integrate clinic phone system + enable SMS texting",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1953,6 +2112,7 @@ export const PHASES: Phase[] = [
             articleId: "12035308",
             title: "Connect Digitail with Dodo to sync client calls",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -1970,6 +2130,7 @@ export const PHASES: Phase[] = [
             articleId: "9776718",
             title: "ReviewTrackers Integration",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -1981,6 +2142,7 @@ export const PHASES: Phase[] = [
             articleId: "11092747",
             title: "ReviewTree integration",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -1992,6 +2154,7 @@ export const PHASES: Phase[] = [
             articleId: "11196367",
             title: "Get started with the myBalto integration",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2009,6 +2172,7 @@ export const PHASES: Phase[] = [
             articleId: "12305618",
             title: "Notify users about upcoming vaccinations & preventative care",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": null,
               "receptionist": "must-know",
@@ -2020,6 +2184,7 @@ export const PHASES: Phase[] = [
             articleId: "6954125",
             title: "Coupon and Rebate automation with Greenline",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2031,6 +2196,7 @@ export const PHASES: Phase[] = [
             articleId: "9571921",
             title: "Tails AI Assistant – Automate Client Communication",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -2042,6 +2208,7 @@ export const PHASES: Phase[] = [
             articleId: "9859250",
             title: "Tails AI Assistant – Chat Automation",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -2059,6 +2226,7 @@ export const PHASES: Phase[] = [
             articleId: "12377209",
             title: "Wellness Plans in Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -2070,6 +2238,7 @@ export const PHASES: Phase[] = [
             articleId: "11066834",
             title: "Assign a Plan to a Patient",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -2081,6 +2250,7 @@ export const PHASES: Phase[] = [
             articleId: "11066852",
             title: "Activate Benefits for Enrolled pets",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -2092,6 +2262,7 @@ export const PHASES: Phase[] = [
             articleId: "11600060",
             title: "Benefit usage tracking",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "must-know",
@@ -2103,6 +2274,7 @@ export const PHASES: Phase[] = [
             articleId: "11066899",
             title: "Wellness payments issues, collections, retries and refunds",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2127,6 +2299,7 @@ export const PHASES: Phase[] = [
             articleId: "4992569",
             title: "Manage Stock Alerts",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2144,6 +2317,7 @@ export const PHASES: Phase[] = [
             articleId: "12165540",
             title: "Stock Page Overview",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2155,6 +2329,7 @@ export const PHASES: Phase[] = [
             articleId: "5055380",
             title: "Add and Manage Products",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2166,6 +2341,7 @@ export const PHASES: Phase[] = [
             articleId: "5046093",
             title: "Adjust Stock Quantities",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2177,6 +2353,7 @@ export const PHASES: Phase[] = [
             articleId: "6686930",
             title: "Edit Product Expiration Dates and Batch (Lot) numbers",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2188,6 +2365,7 @@ export const PHASES: Phase[] = [
             articleId: "5055432",
             title: "Import Products",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2199,6 +2377,7 @@ export const PHASES: Phase[] = [
             articleId: "12305789",
             title: "Troubleshoot missing inventory items",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2210,6 +2389,7 @@ export const PHASES: Phase[] = [
             articleId: "13305113",
             title: "New Update Stock (Beta): Adjusting Stock Levels in Bulk",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -2227,6 +2407,7 @@ export const PHASES: Phase[] = [
             articleId: "5462695",
             title: "Adjust Product Prices",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2238,6 +2419,7 @@ export const PHASES: Phase[] = [
             articleId: "10458077",
             title: "Minimum Pricing & Volume Discounting",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2249,6 +2431,7 @@ export const PHASES: Phase[] = [
             articleId: "13906225",
             title: "Auto-Increase & Override Sale Price on Purchase Orders (Beta)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2266,6 +2449,7 @@ export const PHASES: Phase[] = [
             articleId: "9466966",
             title: "Add a new Supplier",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2277,6 +2461,7 @@ export const PHASES: Phase[] = [
             articleId: "9448011",
             title: "Purchase Orders List",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2288,6 +2473,7 @@ export const PHASES: Phase[] = [
             articleId: "5046117",
             title: "Purchase Orders - Add Products to Stock",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2299,6 +2485,7 @@ export const PHASES: Phase[] = [
             articleId: "5046301",
             title: "Overview of the Shopping List",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2310,6 +2497,7 @@ export const PHASES: Phase[] = [
             articleId: "12646366",
             title: "The recommended stock ordering workflow",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2327,6 +2515,7 @@ export const PHASES: Phase[] = [
             articleId: "5060499",
             title: "Shop every supplier at once with Vetcove",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2338,6 +2527,7 @@ export const PHASES: Phase[] = [
             articleId: "11895529",
             title: "Link products & order from CDMV through Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2349,6 +2539,7 @@ export const PHASES: Phase[] = [
             articleId: "9479593",
             title: "Easier inventory with Inventory Ally",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2360,6 +2551,7 @@ export const PHASES: Phase[] = [
             articleId: "5046070",
             title: "Barcode Scanner Integration",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2371,6 +2563,7 @@ export const PHASES: Phase[] = [
             articleId: "6704933",
             title: "Maximize safety & efficiency with Cubex",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2395,6 +2588,7 @@ export const PHASES: Phase[] = [
             articleId: "10173445",
             title: "Appointments Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2406,6 +2600,7 @@ export const PHASES: Phase[] = [
             articleId: "5992702",
             title: "Track the Appointment Source",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2417,6 +2612,7 @@ export const PHASES: Phase[] = [
             articleId: "10019453",
             title: "Track Public Calendar Conversions",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2428,6 +2624,7 @@ export const PHASES: Phase[] = [
             articleId: "9853697",
             title: "Summarized Production Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2439,6 +2636,7 @@ export const PHASES: Phase[] = [
             articleId: "9853862",
             title: "Detailed Production Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2450,6 +2648,7 @@ export const PHASES: Phase[] = [
             articleId: "8021225",
             title: "Reminder Protocols Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2461,6 +2660,7 @@ export const PHASES: Phase[] = [
             articleId: "10173445",
             title: "Appointments Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2472,6 +2672,7 @@ export const PHASES: Phase[] = [
             articleId: "8021294",
             title: "Visits Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": null,
               "receptionist": null,
@@ -2483,6 +2684,7 @@ export const PHASES: Phase[] = [
             articleId: "10720888",
             title: "Flowboard Report (Overview)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2494,6 +2696,7 @@ export const PHASES: Phase[] = [
             articleId: "11019867",
             title: "Client Report (Overview)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2505,6 +2708,7 @@ export const PHASES: Phase[] = [
             articleId: "12304986",
             title: "Client Emails Export",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2516,6 +2720,7 @@ export const PHASES: Phase[] = [
             articleId: "11419970",
             title: "Clinic Performance Metrics Dashboard",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2527,6 +2732,7 @@ export const PHASES: Phase[] = [
             articleId: "13844715",
             title: "Timesheet Report (Beta)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "good-to-know",
@@ -2544,6 +2750,7 @@ export const PHASES: Phase[] = [
             articleId: "5042127",
             title: "Sales Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2555,6 +2762,7 @@ export const PHASES: Phase[] = [
             articleId: "9892527",
             title: "Sales Report vs Payments Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2566,6 +2774,7 @@ export const PHASES: Phase[] = [
             articleId: "10458106",
             title: "Sales Analysis Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2577,6 +2786,7 @@ export const PHASES: Phase[] = [
             articleId: "9992219",
             title: "Credit Balance Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2588,6 +2798,7 @@ export const PHASES: Phase[] = [
             articleId: "8030998",
             title: "Accounts Receivable Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2599,6 +2810,7 @@ export const PHASES: Phase[] = [
             articleId: "10449938",
             title: "Historical AR Total (How-to)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2610,6 +2822,7 @@ export const PHASES: Phase[] = [
             articleId: "9853412",
             title: "Discounts Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2621,6 +2834,7 @@ export const PHASES: Phase[] = [
             articleId: "11047908",
             title: "Staff Commissions (Sales-Based)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2632,6 +2846,7 @@ export const PHASES: Phase[] = [
             articleId: "11067026",
             title: "Wellness Plans Reporting and Insights",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2649,6 +2864,7 @@ export const PHASES: Phase[] = [
             articleId: "7926467",
             title: "Product Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2660,6 +2876,7 @@ export const PHASES: Phase[] = [
             articleId: "9286893",
             title: "Stock Movement Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2677,6 +2894,7 @@ export const PHASES: Phase[] = [
             articleId: "9286841",
             title: "Vaccination Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -2688,6 +2906,7 @@ export const PHASES: Phase[] = [
             articleId: "8028537",
             title: "Lab Tests Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -2699,6 +2918,7 @@ export const PHASES: Phase[] = [
             articleId: "5063097",
             title: "Controlled Substances Report",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": null,
               "receptionist": null,
@@ -2716,6 +2936,7 @@ export const PHASES: Phase[] = [
             articleId: "12060480",
             title: "AAHA Codes",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": null,
               "receptionist": null,
@@ -2727,6 +2948,7 @@ export const PHASES: Phase[] = [
             articleId: "10183109",
             title: "Power BI Reports in Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2738,6 +2960,7 @@ export const PHASES: Phase[] = [
             articleId: "13700954",
             title: "Using Digitail Redshift for Advanced Reporting & Analytics",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2762,6 +2985,7 @@ export const PHASES: Phase[] = [
             articleId: "4991690",
             title: "Set up the clinic's schedule",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2773,6 +2997,7 @@ export const PHASES: Phase[] = [
             articleId: "8774583",
             title: "Set up schedule templates",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2784,6 +3009,7 @@ export const PHASES: Phase[] = [
             articleId: "11748492",
             title: "Calendar rules & schedule templates (Team Scheduling)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2795,6 +3021,7 @@ export const PHASES: Phase[] = [
             articleId: "10752323",
             title: "New Team Scheduling: set up your team's schedule",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2806,6 +3033,7 @@ export const PHASES: Phase[] = [
             articleId: "12119515",
             title: "Add a public holiday/day off (Team Scheduling)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2817,6 +3045,7 @@ export const PHASES: Phase[] = [
             articleId: "12305540",
             title: "Configure calendar for flexible scheduling & transitions",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2828,6 +3057,7 @@ export const PHASES: Phase[] = [
             articleId: "12305786",
             title: "Calendar greyed out in Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2839,6 +3069,7 @@ export const PHASES: Phase[] = [
             articleId: "12526001",
             title: "Why are my appointments starting 5 minutes off?",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2850,6 +3081,7 @@ export const PHASES: Phase[] = [
             articleId: "5101213",
             title: "Add, Edit or Assign Rooms and Kennels",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2867,6 +3099,7 @@ export const PHASES: Phase[] = [
             articleId: "10727349",
             title: "Automate task management with task templates",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2878,6 +3111,7 @@ export const PHASES: Phase[] = [
             articleId: "9728354",
             title: "Tax Implementation",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2889,6 +3123,7 @@ export const PHASES: Phase[] = [
             articleId: "4991703",
             title: "Set up Visit/Appointment Types",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2900,6 +3135,7 @@ export const PHASES: Phase[] = [
             articleId: "5046084",
             title: "Add and Manage Services",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2911,6 +3147,7 @@ export const PHASES: Phase[] = [
             articleId: "8560112",
             title: "Adjust Service Prices",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -2922,6 +3159,7 @@ export const PHASES: Phase[] = [
             articleId: "5189027",
             title: "Setting Up Discount Templates",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2933,6 +3171,7 @@ export const PHASES: Phase[] = [
             articleId: "11155026",
             title: "Setting Up Forms and Add-On Services for Visit Types",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2950,6 +3189,7 @@ export const PHASES: Phase[] = [
             articleId: "4991723",
             title: "Enable Online Bookings from your Website",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2961,6 +3201,7 @@ export const PHASES: Phase[] = [
             articleId: "4991722",
             title: "Enable Online Bookings from Google Maps",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2972,6 +3213,7 @@ export const PHASES: Phase[] = [
             articleId: "9367107",
             title: "Review your Online Booking Page",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -2989,6 +3231,7 @@ export const PHASES: Phase[] = [
             articleId: "6359805",
             title: "Set Up Chat users",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -3000,6 +3243,7 @@ export const PHASES: Phase[] = [
             articleId: "8731196",
             title: "Set up Reminder Protocols",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -3011,6 +3255,7 @@ export const PHASES: Phase[] = [
             articleId: "9366695",
             title: "Customize Client Notifications & Reminders",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -3022,6 +3267,7 @@ export const PHASES: Phase[] = [
             articleId: "9759770",
             title: "Redirect Emails to a specific Folder",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3039,6 +3285,7 @@ export const PHASES: Phase[] = [
             articleId: "5043097",
             title: "Set up the Clinic's Profile",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3050,6 +3297,7 @@ export const PHASES: Phase[] = [
             articleId: "10045906",
             title: "Set up the Clinic's Preferences",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3061,6 +3309,7 @@ export const PHASES: Phase[] = [
             articleId: "5043104",
             title: "Set up the Clinic's Fiscal Information",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3072,6 +3321,7 @@ export const PHASES: Phase[] = [
             articleId: "9749650",
             title: "Manage your Digitail Subscription",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3083,6 +3333,7 @@ export const PHASES: Phase[] = [
             articleId: "5043100",
             title: "Set up Series & No. for Documents",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3094,6 +3345,7 @@ export const PHASES: Phase[] = [
             articleId: "12016989",
             title: "Manage payments for Digitail account & payment issues",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3105,6 +3357,7 @@ export const PHASES: Phase[] = [
             articleId: "5020995",
             title: "Multi-locations Workflow",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -3122,6 +3375,7 @@ export const PHASES: Phase[] = [
             articleId: "5043093",
             title: "Add or Edit Users/Staff Members",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3133,6 +3387,7 @@ export const PHASES: Phase[] = [
             articleId: "5043095",
             title: "Add, Edit, or Delete User Roles & Permissions",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3144,6 +3399,7 @@ export const PHASES: Phase[] = [
             articleId: "12305610",
             title: "Why does a team member fail to save when their details are added?",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3161,6 +3417,7 @@ export const PHASES: Phase[] = [
             articleId: "12000849",
             title: "Manage Login and Security Settings in Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3172,6 +3429,7 @@ export const PHASES: Phase[] = [
             articleId: "7000297",
             title: "Set an Automatic Logout",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3183,6 +3441,7 @@ export const PHASES: Phase[] = [
             articleId: "8656131",
             title: "Set up Okta with Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3200,6 +3459,7 @@ export const PHASES: Phase[] = [
             articleId: "5042634",
             title: "Create SOAP/Record Templates",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3211,6 +3471,7 @@ export const PHASES: Phase[] = [
             articleId: "5043103",
             title: "Set up Forms and Certificates",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3222,6 +3483,7 @@ export const PHASES: Phase[] = [
             articleId: "5992864",
             title: "Automate Dose Guidelines",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3233,6 +3495,7 @@ export const PHASES: Phase[] = [
             articleId: "5992737",
             title: "Set up Canned Treatment Plans (Estimates)",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3244,6 +3507,7 @@ export const PHASES: Phase[] = [
             articleId: "5043101",
             title: "Create Shortcuts for Diagnoses",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": null,
               "receptionist": null,
@@ -3255,6 +3519,7 @@ export const PHASES: Phase[] = [
             articleId: "4855694",
             title: "Set Reference Values for Lab Results",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": null,
               "receptionist": null,
@@ -3272,6 +3537,7 @@ export const PHASES: Phase[] = [
             articleId: "5046068",
             title: "Label Printer Customization & Integration",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -3283,6 +3549,7 @@ export const PHASES: Phase[] = [
             articleId: "12085136",
             title: "Troubleshooting Label Printing in Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": "good-to-know",
@@ -3294,6 +3561,7 @@ export const PHASES: Phase[] = [
             articleId: "13335523",
             title: "Digitail Hardware Recommendations",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "good-to-know",
@@ -3311,6 +3579,7 @@ export const PHASES: Phase[] = [
             articleId: "9006168",
             title: "Set up Microvet Labs with Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3322,6 +3591,7 @@ export const PHASES: Phase[] = [
             articleId: "4954748",
             title: "Set up IDEXX Labs with Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3333,6 +3603,7 @@ export const PHASES: Phase[] = [
             articleId: "4855182",
             title: "Set up Antech Labs with Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3344,6 +3615,7 @@ export const PHASES: Phase[] = [
             articleId: "8556399",
             title: "Set up Heska Labs with Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3355,6 +3627,7 @@ export const PHASES: Phase[] = [
             articleId: "7036451",
             title: "Set up Ellie Diagnostics Labs with Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3366,6 +3639,7 @@ export const PHASES: Phase[] = [
             articleId: "7438031",
             title: "Set up Sound with Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3377,6 +3651,7 @@ export const PHASES: Phase[] = [
             articleId: "6916916",
             title: "Set up IDEXX Web PACS with Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3388,6 +3663,7 @@ export const PHASES: Phase[] = [
             articleId: "4885472",
             title: "Set up Zoetis (VetFUSE) with Digitail",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3399,6 +3675,7 @@ export const PHASES: Phase[] = [
             articleId: "12231958",
             title: "Connect Greywind to access multiple lab partners",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3410,6 +3687,7 @@ export const PHASES: Phase[] = [
             articleId: "12638610",
             title: "Digitail Integration Setup Guide for Modeus Vet S8",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3421,6 +3699,7 @@ export const PHASES: Phase[] = [
             articleId: "13200885",
             title: "Digitail–Vetsource Integration Guide",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3432,6 +3711,7 @@ export const PHASES: Phase[] = [
             articleId: "13604708",
             title: "Migrating from Heska to Antech V6",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": null,
@@ -3449,6 +3729,7 @@ export const PHASES: Phase[] = [
             articleId: "10852209",
             title: "Set up DSP & Terminals",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3460,6 +3741,7 @@ export const PHASES: Phase[] = [
             articleId: "10722701",
             title: "1099-K Form FAQ for Clinics Using DSP",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3477,6 +3759,7 @@ export const PHASES: Phase[] = [
             articleId: "11066682",
             title: "Getting Started with Digitail Wellness Plans",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "good-to-know",
@@ -3494,6 +3777,7 @@ export const PHASES: Phase[] = [
             articleId: "11832176",
             title: "Tails Intake Agent Settings: Complete Configuration Guide",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3518,6 +3802,7 @@ export const PHASES: Phase[] = [
             articleId: "4954785",
             title: "Easy snippets with TextBlaze",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "good-to-know",
               "vet-technician": "good-to-know",
               "receptionist": "must-know",
@@ -3529,6 +3814,7 @@ export const PHASES: Phase[] = [
             articleId: "12812966",
             title: "In-Practice Patient Workflows — Interactive Demos",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -3546,6 +3832,7 @@ export const PHASES: Phase[] = [
             articleId: "8658432",
             title: "Tails AI Assistant",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -3557,6 +3844,7 @@ export const PHASES: Phase[] = [
             articleId: "12649348",
             title: "Mastering Tails AI Prompts",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -3568,6 +3856,7 @@ export const PHASES: Phase[] = [
             articleId: "9776731",
             title: "Tails AI Assistant – Summarize Patient's Profile",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "good-to-know",
@@ -3579,6 +3868,7 @@ export const PHASES: Phase[] = [
             articleId: "9611715",
             title: "Tails AI Assistant – Analyze patient's files with Vision Capabilities",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -3590,6 +3880,7 @@ export const PHASES: Phase[] = [
             articleId: "9389127",
             title: "Tails AI Assistant – Prompts Library",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -3601,6 +3892,7 @@ export const PHASES: Phase[] = [
             articleId: "11761954",
             title: "Download & Customize AI Responses as PDFs",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": "must-know",
@@ -3618,6 +3910,7 @@ export const PHASES: Phase[] = [
             articleId: "11406506",
             title: "Tails AI Practice Manager",
             roles: {
+              "general-user": "must-know",
               "veterinarian": null,
               "vet-technician": null,
               "receptionist": null,
@@ -3635,6 +3928,7 @@ export const PHASES: Phase[] = [
             articleId: "13453717",
             title: "Tails AI Dictation Quick SOAP Advanced Rules & Preferences",
             roles: {
+              "general-user": "must-know",
               "veterinarian": "must-know",
               "vet-technician": "must-know",
               "receptionist": null,
@@ -3661,6 +3955,7 @@ export function getLessonsForRole(
   lessons: Phase["modules"][0]["lessons"],
   role: RoleValue
 ): Phase["modules"][0]["lessons"] {
+  if (role === "general-user") return lessons;
   return lessons.filter((l) => l.roles[role] !== null);
 }
 

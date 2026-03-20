@@ -4,7 +4,7 @@ const STORAGE_KEY = "digitail-academy-progress";
 
 const DEFAULT_PROGRESS: UserProgress = {
   completedLessons: [],
-  currentRole: "veterinarian",
+  currentRole: "general-user",
 };
 
 export function getProgress(): UserProgress {

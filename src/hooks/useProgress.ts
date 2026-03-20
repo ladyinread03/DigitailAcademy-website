@@ -7,7 +7,7 @@ import { getProgress, toggleLesson, setRole } from "@/lib/progress";
 export function useProgress() {
   const [progress, setProgress] = useState<UserProgress>({
     completedLessons: [],
-    currentRole: "veterinarian",
+    currentRole: "general-user",
   });
   const [loaded, setLoaded] = useState(false);
 
